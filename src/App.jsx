@@ -54,7 +54,7 @@ const Album = () => {
                 <Card className={classes.card}>
                   <CardMedia
                     className={classes.cardMedia}
-                    image="https://source.unsplash.com/random"
+                    image="https://picsum.photos/800/600"
                     title="Image title"
                   />
                   <CardContent className={classes.cardContent}>
